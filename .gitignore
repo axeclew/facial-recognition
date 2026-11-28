@@ -1,0 +1,16 @@
+# Build output
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.cmake.user
+
+# Local biometric data and trained models must never be committed.
+data/people.tsv
+data/photos/
+data/model.yml
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
